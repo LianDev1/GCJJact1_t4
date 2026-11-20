@@ -16,6 +16,8 @@ public class InfoControlador {
     // Endpoint 2: Lista simulada de materias
     @GetMapping("/materias")
     public List<String> obtenerMaterias() {
-        return List.of("Programación Web", "Bases de Datos", "Estructuras de Datos dos");
+        return List.of("Programación Web", "Bases de Datos", "Estructuras de Datos dos preuba
+        
+        ");
     }
 }
